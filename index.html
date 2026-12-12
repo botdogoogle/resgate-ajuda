@@ -90,19 +90,6 @@
 </head>
 
 <body>
-    <!-- Header rosa com logo 
-    <header class="site-header is-overlap">
-        <div class="site-header__accent"></div>
-        <div class="site-header__in">
-            <div class="brand-logo" aria-label="Resgaute — Abrigo de animais">
-                <img src="imagens/logoo.png" alt="Resgaute — Abrigo de animais" loading="eager" fetchpriority="high"
-                    decoding="sync">
-            </div>
-            opcional: botão de doação
-    <a href="#doar" class="btn-ghost">Doe agora</a> 
-        </div>
-    </header>-->
-
     <!-- Banner Principal -->
     <section class="banner-section">
         <div class="banner-container">
@@ -118,25 +105,6 @@
                     <iframe width="560" height="315" src="https://www.youtube.com/embed/73nQrLsHPrg?si=pu6i1LIbh6NyBpHw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="max-width: 100%; border-radius: 10px;"></iframe>
                 </div>
             </div>
-
-            <!-- Modal CNPJ -->
-            <div id="cnpjModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="cnpjTitle">
-                <div class="modal__backdrop" data-close-modal=""></div>
-                <div class="modal__dialog" role="document">
-                    <div class="modal__header">
-                        <h3 id="cnpjTitle">Documento CNPJ</h3>
-                        <button class="modal__close" type="button" data-close-modal="" aria-label="Fechar" id="dffb89f7-5bd5-e8d1-44b3-f86e07100d39">×</button>
-                    </div>
-                    <div class="modal__body">
- <div id="cnpjImage" style="background: #f9f9f9; border: 2px solid #ddd; padding: 20px; text-align: center; color: #666; font-family: sans-serif; border-radius: 8px;">Documento de CNPJ disponível para consulta oficial.</div>
-                    </div>
-                </div>
-            </div>
-
-<button class="transformation-cta-btn pulse-animation" onclick="openCnpjModal()" id="72bf1033-e4b9-8124-1538-a159ae222cb0">
-                VER CNPJ DO ABRIGO
-            </button>
-
         </section>
 
         <!-- Seção Entenda Nosso Propósito -->
@@ -658,21 +626,6 @@
                 }, 2000);
             });
         }
-
-        // Modal CNPJ
-        const modal = document.getElementById('cnpjModal');
-
-        function openCnpjModal() {
-            modal.style.display = 'flex';
-            modal.setAttribute('aria-hidden', 'false');
-        }
-        document.querySelectorAll('[data-close-modal]').forEach(btn => {
-            btn.onclick = () => {
-                modal.style.display = 'none';
-                modal.setAttribute('aria-hidden', 'true');
-            };
-        });
-    </script>
     </script>
 </body>
 </html>
